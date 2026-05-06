@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+Untitled-*.ipynb
+
+# Editor / IDE
+.vscode/
+.idea/
+.claude/
+
+# Raw data (too large for GitHub — regenerate via rating_engine.py)
+odis_male/
+odis_male_json/
+
+# Large generated files (regenerate via training scripts)
+ratings_output/deliveries.csv
+model_output/innings1_features.csv
+model_output/innings2_features.csv
+model_output/features.csv
+
+# Streamlit cache
+.streamlit/secrets.toml
